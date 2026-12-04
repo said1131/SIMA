@@ -20,8 +20,10 @@ simaRouter.get('/servicios', optionalAuth, ah(ctrl.getServicios));
 simaRouter.get('/servicios/:id', ah(ctrl.getServicioById));
 simaRouter.post('/servicios', ...soloPersonal, ah(ctrl.postServicio));
 simaRouter.put('/servicios/:id', ...soloPersonal, ah(ctrl.putServicio));
+// --- SERVICIOS ---
 simaRouter.patch('/servicios/:id/activo', ...soloPersonal, ah(ctrl.patchServicioActivo));
 
+// --- SERVICIOS ---
 // --- VEHÍCULOS ---
 simaRouter.get('/vehiculos', requireAuth, ah(ctrl.getVehiculos));
 simaRouter.post('/vehiculos', ...soloCliente, ah(ctrl.postVehiculo));
